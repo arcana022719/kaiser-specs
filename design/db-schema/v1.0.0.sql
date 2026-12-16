@@ -58,6 +58,8 @@ CREATE TABLE IF NOT EXISTS public.zone (
 );
 CREATE UNIQUE INDEX IF NOT EXISTS idx_zone_code_live
   ON public.zone (code) WHERE archived_at IS NULL;
+CREATE INDEX IF NOT EXISTS idx_zone_updated_at
+  ON public.zone (updated_at);
 
 CREATE TABLE IF NOT EXISTS public.baseline_node (
   id          bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
@@ -74,6 +76,8 @@ CREATE TABLE IF NOT EXISTS public.baseline_node (
 );
 CREATE INDEX IF NOT EXISTS idx_baseline_node_zone
   ON public.baseline_node (zone_uuid) WHERE archived_at IS NULL;
+CREATE INDEX IF NOT EXISTS idx_baseline_node_updated_at
+  ON public.baseline_node (updated_at);
 
 -- ---------------------------------------------------------------------------
 -- 3. Crowdsourced Signals & Consensus Aggregates
@@ -123,6 +127,8 @@ CREATE UNIQUE INDEX IF NOT EXISTS idx_status_aggregate_active
 CREATE INDEX IF NOT EXISTS idx_status_aggregate_valid
   ON public.status_aggregate (valid_until)
   WHERE archived_at IS NULL AND resolved_at IS NULL;
+CREATE INDEX IF NOT EXISTS idx_status_aggregate_updated_at
+  ON public.status_aggregate (updated_at);
 
 -- ---------------------------------------------------------------------------
 -- 4. Silent Abuse Enforcement & RA 10173 Compliance
@@ -179,5 +185,7 @@ CREATE TABLE IF NOT EXISTS public.system_config (
 );
 CREATE UNIQUE INDEX IF NOT EXISTS idx_system_config_key_live
   ON public.system_config (feature, name) WHERE archived_at IS NULL;
+CREATE INDEX IF NOT EXISTS idx_system_config_updated_at
+  ON public.system_config (updated_at);
 
 COMMIT;
