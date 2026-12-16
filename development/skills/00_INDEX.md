@@ -7,7 +7,7 @@
 ## Reading Order by Task
 
 - **New to the project:** `01_ARCHITECTURE.md` → `02_PROJECT_STRUCTURE.md` → `16_ENGINEERING_PRINCIPLES.md`
-- **Database / sync work:** `07_DATABASE.md` → `../db-design-choices.md` → `04_CHANGE_RULES.md`
+- **Database / sync work:** `07_DATABASE.md` → `../../design/db-design-choices.md` → `04_CHANGE_RULES.md`
 - **API / client work:** `08_API.md` → `09_SECURITY.md` → `04_CHANGE_RULES.md`
 - **Debugging / incidents:** `05_DEBUGGING_PLAYBOOK.md` → `06_FAILURE_STORIES.md`
 - **Shipping / testing:** `11_TESTING.md` → `10_DEPLOYMENT.md` → `14_DEVELOPER_WORKFLOWS.md`
@@ -24,7 +24,7 @@
 | `04_CHANGE_RULES.md` | Lockstep sets and blast radius | 2026-11-23 | Initial (pre-code) |
 | `05_DEBUGGING_PLAYBOOK.md` | Logs and symptom lookup | 2026-11-23 | Initial (pre-code) |
 | `06_FAILURE_STORIES.md` | Incident postmortems | 2026-11-23 | Initial (pre-code) |
-| `07_DATABASE.md` | Offline-first Postgres/SQLite rules | 2026-11-23 | Initial (from `db-design-choices.md`) |
+| `07_DATABASE.md` | Offline-first Postgres/SQLite rules | 2026-11-23 | Initial (from `design/db-design-choices.md`) |
 | `08_API.md` | API contracts and auth | 2026-11-23 | Initial (pre-code) |
 | `09_SECURITY.md` | Privacy, auth, and secrets | 2026-11-23 | Initial (pre-code) |
 | `10_DEPLOYMENT.md` | Release order and targets | 2026-11-23 | Initial (pre-code) |
@@ -41,4 +41,4 @@ Add rough notes to `INBOX.md` using its template, or edit a target document dire
 
 ## Changelog
 
-- **2026-11-23:** Initial skills set generated from `handoff.md`, `AGENTS.md`, `business-logic-v1.0.md`, and `db-design-choices.md` before application code exists.
+- **2026-11-23:** Initial skills set generated from `handoff.md`, `AGENTS.md`, `analysis/business-logic-v1.0.md`, and `design/db-design-choices.md` before application code exists.

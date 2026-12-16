@@ -2,11 +2,11 @@
 
 **Purpose:** Threat model, authentication, authorization, privacy-by-design rules, and secrets handling.
 
-**Confidence note:** Verified against `business-logic-v1.0.md` and `db-design-choices.md` on 2026-11-23. Runtime code not yet written. The code wins (see 16).
+**Confidence note:** Verified against `analysis/business-logic-v1.0.md` and `design/db-design-choices.md` on 2026-11-23. Runtime code not yet written. The code wins (see 16).
 
 ## Authentication & Authorization
 
-- **Auth:** Google Sign-In integration required by `business-logic-v1.0.md`.
+- **Auth:** Google Sign-In integration required by `analysis/business-logic-v1.0.md`.
 - **Ownership stamping:** server stamps `created_by` and action actor columns from the authenticated session; never trust client-supplied actor UUIDs.
 
 ## Privacy by Design (Required Solution Layers)

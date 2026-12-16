@@ -2,7 +2,7 @@
 
 **Purpose:** High-level system model, repository ownership, data flow, hard boundaries, and decision records. Read this first.
 
-**Confidence note:** Verified against `AGENTS.md` and `db-design-choices.md` on 2026-11-23. Application code does not exist yet. The code wins (see 16).
+**Confidence note:** Verified against `AGENTS.md` and `design/db-design-choices.md` on 2026-11-23. Application code does not exist yet. The code wins (see 16).
 
 ## One-Paragraph Model
 
@@ -21,7 +21,7 @@ Kaiser is a multi-repo, offline-first platform split across four repositories: `
 
 - **Server-only `id`:** `bigint GENERATED ALWAYS AS IDENTITY` never leaves Postgres. *Miss → ID collisions across offline clients and enumeration risk.*
 - **Server-stamped actors:** `created_by` and action actor columns come from the authenticated session, never from client payloads. *Miss → clients can spoof ownership.*
-- **Privacy by design:** Location protection, retention limits, no per-user trails, aggregation thresholds, and explicit consent for any data resale (from `business-logic-v1.0.md`).
+- **Privacy by design:** Location protection, retention limits, no per-user trails, aggregation thresholds, and explicit consent for any data resale (from `analysis/business-logic-v1.0.md`).
 
 ## Decision Records
 
@@ -31,4 +31,4 @@ Kaiser is a multi-repo, offline-first platform split across four repositories: `
 
 ## Debt Register
 
-- Application code, `git-guidelines.md`, finalized `business-logic-v1.1.md`, and `db-schema/v1.0.0.sql` are not yet created.
+- Application code, `development/git-guidelines.md`, finalized `analysis/business-logic-v1.1.md`, and `design/db-schema/v1.0.0.sql` are not yet created.

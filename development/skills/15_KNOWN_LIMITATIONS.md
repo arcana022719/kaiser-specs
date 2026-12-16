@@ -8,7 +8,7 @@
 
 - **Empty app repos:** `kaiser-web`, `kaiser-api`, and `kaiser-android` contain only `AGENTS.md`.
 
-## Architectural Constraints (from `db-design-choices.md`)
+## Architectural Constraints (from `design/db-design-choices.md`)
 
 - Row-level LWW loses concurrent edits on the same row; fast client clocks can win conflicts.
 - No per-edit audit history on base tables unless an append-only audit table is added.

@@ -2,7 +2,7 @@
 
 **Purpose:** Known limits, indexing strategy, and hot-path considerations.
 
-**Confidence note:** Initial pre-code placeholder on 2026-11-23. Based on `db-design-choices.md`. The code wins (see 16).
+**Confidence note:** Initial pre-code placeholder on 2026-11-23. Based on `design/db-design-choices.md`. The code wins (see 16).
 
 ## Database Indexing Baseline
 

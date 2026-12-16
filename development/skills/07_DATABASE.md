@@ -2,9 +2,9 @@
 
 **Purpose:** Identity strategy, constraints, soft deletes, sync invariants, and migration rules.
 
-**Confidence note:** Verified against `kaiser-specs/db-design-choices.md` and `kaiser-specs/db-schema/v1.0.0.sql` on 2026-11-23. The code wins (see 16).
+**Confidence note:** Verified against `kaiser-specs/design/db-design-choices.md` and `kaiser-specs/design/db-schema/v1.0.0.sql` on 2026-11-23. The code wins (see 16).
 
-## MVP Tables (`db-schema/v1.0.0.sql`)
+## MVP Tables (`design/db-schema/v1.0.0.sql`)
 
 - `zone`: 92 Baybay City barangay hex cells + `density_tier` (`urban_campus` / `rural`) and `consensus_threshold`.
 - `baseline_node`: offline-synced static reference nodes (`transit_hub`, `bank_atm`, `road_corridor`, `emergency_contact`).

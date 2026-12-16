@@ -8,7 +8,7 @@
 
 - *(To be populated once `kaiser-api`, `kaiser-web`, and `kaiser-android` are scaffolded.)*
 
-## Expected Sync Failure Modes (from `db-design-choices.md`)
+## Expected Sync Failure Modes (from `design/db-design-choices.md`)
 
 - **Row silently stops syncing:** check whether a local mutation forgot to bump `updated_at`, or non-sync code wrote `synchronized_at`.
 - **Infinite push retry on empty stamp:** server must acknowledge rows with an empty change stamp that it already holds.

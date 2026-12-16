@@ -12,11 +12,13 @@ kaiser-ecosystem/
 ├── handoff.md                # Skills generation/maintenance guide
 ├── kaiser-specs/             # Product specifications & DB schema
 │   ├── AGENTS.md
-│   ├── business-logic-v1.0.md
-│   ├── db-design-choices.md
-│   ├── sense-making.md
-│   ├── git-guidelines.md     # (Pending download from VSUEE)
-│   └── skills/               # 00_INDEX.md, INBOX.md, 01..16
+│   ├── planning/             # sense-making.md
+│   ├── analysis/             # business-logic-v1.0.md, business-logic-v1.1*.md
+│   ├── design/               # db-design-choices.md, db-schema/
+│   ├── development/          # git-guidelines.md, skills/ (00_INDEX.md, INBOX.md, 01..16)
+│   ├── deployment/
+│   ├── testing/
+│   └── maintenance/
 ├── kaiser-web/               # Front-end web application
 │   └── AGENTS.md
 ├── kaiser-api/               # Back-end API (Supabase bridge)

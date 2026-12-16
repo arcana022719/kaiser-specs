@@ -11,7 +11,7 @@
 
 ## Tooling, Formatting, and Commit Conventions
 
-- **Commit format (`git-guidelines.md`):** `scope: Imperative summary` (sentence case, no period, <= 50 chars).
+- **Commit format (`development/git-guidelines.md`):** `scope: Imperative summary` (sentence case, no period, <= 50 chars).
 - **Scopes:** `kaiser-specs[/<feature>]`, `kaiser-api[/<feature>]`, `kaiser-web[/<feature>]`, `kaiser-app[/<feature>]`.
 - **AI exclusion:** never add any AI agent as author of commits, tags, releases, or PRs.
 - *(Code linters/formatters to be filled once `kaiser-web`, `kaiser-api`, and `kaiser-android` tech stacks are scaffolded.)*
