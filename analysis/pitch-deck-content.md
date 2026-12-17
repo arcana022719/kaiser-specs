@@ -9,15 +9,16 @@
 
 ## Typography & Visual System
 
-- **Primary Font (Sans-Serif):** **Segoe UI**
-  - Slide Titles: `32–40 pt` Bold
-  - Card / Section Headers: `18–20 pt` Bold
-  - Body / Bullet Text: `15–17 pt` Regular (short, high-contrast phrases; max 8–12 words per bullet)
-  - KPI Hero Numbers: `28–36 pt` Bold
-- **Secondary Font (Monospace):** **Consolas**
-  - Technical identifiers, compliance tags, currency/metric badges (`RA 10173`, `PHP 28,500`, `ephemeral_actor_hash`, `kaiser-android`) at `12–15 pt`
+- **Primary Font (Sans-Serif):** **Poppins**
+  - Slide 1 Title: `40 pt` Bold
+  - Slide Titles & Card Headings: `24–28 pt` Bold
+  - KPI Hero Numbers: `24–32 pt` Bold
+- **Secondary Font (Sans-Serif):** **Roboto**
+  - Slide 1 Tagline: `21 pt` Regular (within `18–24 pt`)
+  - Body / Large Key Points: `18 pt` Regular/Bold (minimum `18 pt`, no bullets or paragraphs)
+  - Footnotes / Citations / Source Tags: `10.5–11 pt` Regular (within `10–12 pt`)
 - **Color Palette:** Deep Navy (`#0B1628`) canvas, Slate Card (`#132238`), Civic Teal (`#14B8A6`) primary accent, Warm Amber (`#F59E0B`) highlight/metric accent, Sky Blue (`#38BDF8`) secondary accent, Coral (`#F87171`) risk/negative callout.
-- **Visual Strategy:** Favor KPI cards, PESTEL impact/urgency bar chart, 3-stage privacy/sync architecture diagram, and revenue/NPV charts over prose paragraphs.
+- **Visual Strategy:** High-contrast KPI cards, PESTEL impact/urgency bar chart (Slide 2), Android UI mockups for Offline Baybay Map & 3-Tap Reporting (Slides 1 & 3), and Revenue/NPV charts (Slide 5) instead of dense paragraphs.
 
 ---
 
